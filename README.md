@@ -18,6 +18,7 @@ go build -o tasks .
 ./tasks add "Buy groceries"        # Add a task
 ./tasks list                       # List all tasks
 ./tasks list --limit 2             # List first N tasks
+./tasks search "grocery"           # Search tasks by keyword
 ./tasks complete 1                 # Mark task #1 as done
 ./tasks delete 1                   # Delete task #1
 ```
